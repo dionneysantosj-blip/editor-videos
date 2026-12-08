@@ -3,6 +3,13 @@
 Kit de edição cinematográfica (Remotion + HyperFrames) construído a partir da análise de 5 vídeos de referência.
 **Leia primeiro `estilo/DIAGNOSTICO.md`**: é a fonte da verdade do estilo.
 
+## Regras do usuário (obrigatórias)
+- **Não executar comandos nem renderizar sem pedido explícito.** Pré-produção = só ler, planejar e responder. Não criar vídeos de teste.
+- Texto na tela = **apenas palavras de impacto** do roteiro (sem legenda corrida), salvo pedido contrário.
+- Mídia do usuário fica no **Google Drive** (conector): pasta `PROJETO VÍDEO 1 - CLAUDE` › `PROJETO VÍDEO 1`.
+- Clipe mais curto que o trecho de fala → desacelerar o necessário para cobrir (avisar se < 70%).
+- Documentos de cada projeto em `projetos/<slug>/` (roteiro, mapa de cenas, plano de edição).
+
 ## Divisão de trabalho
 - **O usuário envia** narração + imagens/vídeos prontos (e depois o roteiro). **Claude faz só a edição.**
 - **Formatos:** sempre os dois — `16x9` (1920×1080) e `9x16` (1080×1920), 30 fps.
@@ -17,7 +24,7 @@ Kit de edição cinematográfica (Remotion + HyperFrames) construído a partir d
    `python3 -I scripts/transcrever.py public/projetos/<slug>/narracao.wav` → `legendas.json`, `transcricao.txt`, `pausas.json`.
    (requer `pip install faster-whisper`; primeira execução baixa o modelo `small`.)
 3. **Plano de edição** (mostrar ao usuário e esperar aprovação antes de renderizar): para cada trecho — tempo do corte, mídia, movimento, transição, textos (impacto/rótulos/HUD), SFX. Cortes caem no início de palavras-chave; use `pausas.json` para respiros.
-4. Criar `src/videos/<slug>/<Nome>.tsx` usando `src/kit` (modelo: `src/videos/demo/DemoA|B|C.tsx`) e registrar em `src/Root.tsx` nos dois formatos.
+4. Criar `src/videos/<slug>/<Nome>.tsx` usando `src/kit` e registrar em `src/Root.tsx` **no formato que o usuário pedir** (ele informa vertical/horizontal a cada vídeo).
 5. Conferir quadros: `npx remotion still <Id>-16x9 /tmp/x.jpg --frame=N --scale=0.5`.
 6. Render + master: `npx remotion render <Id>-16x9 out/<Id>-16x9.mp4` e `scripts/masterizar.sh out/<Id>-16x9.mp4` (−14 LUFS, −1 dBTP). Repetir para `9x16`.
 7. Commit + push (o container é temporário).
@@ -48,4 +55,3 @@ SFX originais sintetizados em `public/sfx` (`python3 -I scripts/gerar_sfx.py` re
 ## Ambiente (nuvem)
 - Remotion usa o Chromium local configurado em `remotion.config.ts` (o download do navegador é bloqueado).
 - `fonts.gstatic.com` não é acessível pelo navegador do render → por isso as fontes são locais.
-- Demos (`Demos-do-kit`) usam `public/demo/`, que não vai para o git (narração de referência de terceiros).

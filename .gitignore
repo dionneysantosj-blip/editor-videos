@@ -17,9 +17,7 @@ out/
 !public/sfx/*.wav
 !public/overlays/*.webm
 
-# Material de teste (narração de referência de terceiros) e mídia dos projetos do usuário
-public/demo/*
-!public/demo/legendas.json
+# Mídia dos projetos do usuário (fica no Google Drive)
 public/projetos/**/*.jpg
 public/projetos/**/*.jpeg
 public/projetos/**/*.png
