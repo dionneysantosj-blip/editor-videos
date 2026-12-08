@@ -12,3 +12,21 @@ out/
 *.mov
 *.webm
 *.wav
+
+# Exceções: ativos do kit que DEVEM ir para o git
+!public/sfx/*.wav
+!public/overlays/*.webm
+
+# Material de teste (narração de referência de terceiros) e mídia dos projetos do usuário
+public/demo/*
+!public/demo/legendas.json
+public/projetos/**/*.jpg
+public/projetos/**/*.jpeg
+public/projetos/**/*.png
+public/projetos/**/*.mp3
+public/projetos/**/*.m4a
+# a trilha de drone é regenerável (scripts/gerar_sfx.py) e pesada
+public/sfx/drone-trilha.wav
+
+# estado local do HyperFrames
+.hyperframes/

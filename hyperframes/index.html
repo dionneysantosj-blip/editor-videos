@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      /* Paleta do kit (estilo B) — ver estilo/DIAGNOSTICO.md */
+      @font-face { font-family: "Oswald"; font-weight: 500; src: url("assets/fonts/Oswald-500.ttf"); }
+      @font-face { font-family: "Oswald"; font-weight: 600; src: url("assets/fonts/Oswald-600.ttf"); }
+      @font-face { font-family: "JetBrains Mono"; font-weight: 400; src: url("assets/fonts/JetBrainsMono-400.ttf"); }
+      :root {
+        --ground: transparent;
+        --ink: #f2f2f2;
+        --fg: #f2f2f2;
+        --muted: #c9c9c9;
+        --brand: #f5a623;
+        --font-display: "Oswald", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: transparent; }
+      #root { width: 100%; height: 100%; position: relative; }
+      #hud-dados { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- Overlay do estilo B: painel de telemetria sobre o B-roll. Renderize com fundo transparente:
+         npx hyperframes render --format webm  -> entra no Remotion com <Overlay src=...> -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="4.5" data-width="1920" data-height="1080">
+      <div
+        id="hud-dados"
+        data-composition-id="telemetry-hud"
+        data-composition-src="compositions/components/telemetry-hud.html"
+        data-start="0"
+        data-duration="4.5"
+        data-track-kind="graphics"
+        data-variable-values='{"readouts":"planeta:Kepler-452b,distância:1.400 anos-luz,ano:385 dias,tamanho:+60% Terra","emphasize":1,"accent":"green","exit":"fade"}'
+      ></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
