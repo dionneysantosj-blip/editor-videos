@@ -1,0 +1,80 @@
+{
+ "lang": "pt",
+ "segs": [
+  {
+   "s": 0.0,
+   "e": 5.56,
+   "t": "A NASA encontrou um planeta tão parecido com a Terra que ele ganhou o apelido de Terra 2.0."
+  },
+  {
+   "s": 5.56,
+   "e": 9.44,
+   "t": "O nome dele é Kepler 452B."
+  },
+  {
+   "s": 9.44,
+   "e": 13.2,
+   "t": "Ele orbita uma estrela extremamente parecida com o nosso Sol."
+  },
+  {
+   "s": 13.2,
+   "e": 19.84,
+   "t": "E o mais impressionante está na chamada Zona Habitável, a região onde a água líquida"
+  },
+  {
+   "s": 19.84,
+   "e": 25.24,
+   "t": "pode existir, um ano por lá dura aproximadamente 385 dias."
+  },
+  {
+   "s": 25.24,
+   "e": 29.2,
+   "t": "O planeta recebe quase a mesma quantidade de energia que a Terra, mas existe um"
+  },
+  {
+   "s": 29.2,
+   "e": 31.0,
+   "t": "detalhe inquietante."
+  },
+  {
+   "s": 31.0,
+   "e": 36.84,
+   "t": "Sua estrela é mais velha que o nosso Sol, e isso levanta uma possibilidade absurda."
+  },
+  {
+   "s": 36.84,
+   "e": 41.84,
+   "t": "Se a vida surgiu por lá, ela pode ter tido bilhões de anos a mais para evoluir."
+  },
+  {
+   "s": 41.84,
+   "e": 48.08,
+   "t": "Ele é cerca de 60% maior que a Terra, o que significa que sua gravidade talvez seja muito"
+  },
+  {
+   "s": 48.08,
+   "e": 49.08,
+   "t": "mais forte."
+  },
+  {
+   "s": 49.08,
+   "e": 54.44,
+   "t": "E se existir vida naquele planeta, ela pode ser maior, mais resistente ou completamente"
+  },
+  {
+   "s": 54.44,
+   "e": 57.64,
+   "t": "diferente de qualquer coisa que conseguimos imaginar."
+  },
+  {
+   "s": 57.68,
+   "e": 63.72,
+   "t": "Ele está a cerca de 1.400 anos-luz da Terra, longe de mais para visitarmos, mas perto o suficiente"
+  },
+  {
+   "s": 63.72,
+   "e": 67.44,
+   "t": "para nos lembrar de que talvez a Terra não seja tão única quanto pensamos."
+  }
+ ]
+}
