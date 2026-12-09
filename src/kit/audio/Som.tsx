@@ -5,15 +5,20 @@ import type { Caption } from "@remotion/captions";
 
 export type NomeSfx =
   | "whoosh" | "whoosh-curto" | "whoosh-longo" | "impacto" | "subdrop" | "riser" | "riser-curto"
-  | "glitch" | "tique" | "tecla" | "flash" | "braam";
+  | "glitch" | "tique" | "tecla" | "flash" | "braam"
+  // versões suaves (preferir em edições contemplativas/documentais)
+  | "whoosh-suave" | "flash-suave" | "glitch-suave" | "impacto-suave" | "revelar"
+  | "contagem-09" | "contagem-12" | "contagem-13";
 
 /** duração de cada SFX em segundos (para posicionar risers que terminam num ponto) */
 export const duracaoSfx: Record<NomeSfx, number> = {
   whoosh: 1.7, "whoosh-curto": 1.25, "whoosh-longo": 2.6, impacto: 4.5, subdrop: 2, riser: 3, "riser-curto": 1.5,
   glitch: 0.45, tique: 0.08, tecla: 0.06, flash: 2.7, braam: 6.5,
+  "whoosh-suave": 2.6, "flash-suave": 3.2, "glitch-suave": 0.3, "impacto-suave": 4.3, revelar: 3.0,
+  "contagem-09": 2.9, "contagem-12": 3.2, "contagem-13": 3.3,
 };
 /** ponto de pico de cada SFX (s): alinhe o pico ao corte */
-const picoSfx: Partial<Record<NomeSfx, number>> = { whoosh: 0.54, "whoosh-curto": 0.22, "whoosh-longo": 1.17, riser: 3, "riser-curto": 1.5 };
+const picoSfx: Partial<Record<NomeSfx, number>> = { whoosh: 0.54, "whoosh-curto": 0.22, "whoosh-longo": 1.17, riser: 3, "riser-curto": 1.5, "whoosh-suave": 0.77, "flash-suave": 0.18, revelar: 0.3 };
 
 /**
  * Efeito sonoro posicionado pelo PICO no segundo `em`.

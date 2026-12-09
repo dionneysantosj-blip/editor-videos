@@ -18,7 +18,7 @@ import {
 } from "../../kit";
 
 const P = "projetos/video-1-kepler-452b";
-const c = (n: string) => `${P}/cenas/${n}.mp4`;
+const c = (n: string) => `${P}/cenas-hd/${n}.mp4`;
 const legendas = legendasJson as Caption[];
 
 export const DURACAO_S = 105;
@@ -44,7 +44,7 @@ const cenas: Cena[] = [
   { ate: 31.5, shot: { src: c("1.7"), movimento: "aproximar", filtro: "brightness(0.45) contrast(1.2) saturate(0.8)" }, transicao: "flash" },
   { ate: 35.34, shot: { src: c("1.8"), movimento: "afastar", filtro: "brightness(0.75)" }, transicao: "mergulhoPreto" },
   { ate: 43.64, shot: { src: c("1.5"), movimento: "aproximar", intensidade: 0.1, inicioFonte: 5 } },
-  { ate: 49.32, shot: { src: c("1.9-lento"), movimento: "aproximar", velocidade: 0.99, filtro: "brightness(0.68) saturate(0.7)" }, transicao: "zoomAtraves" },
+  { ate: 49.32, shot: { src: c("1.9-lento"), movimento: "aproximar", velocidade: 0.98, filtro: "brightness(0.68) saturate(0.7)" }, transicao: "zoomAtraves" },
   { ate: 54.02, shot: { src: c("1.14"), movimento: "afastar", inicioFonte: 8, filtro: "saturate(0.85)" } },
   { ate: 58.14, shot: { src: c("1.10"), movimento: "descer", filtro: "brightness(0.6) contrast(1.1) saturate(0.7)" }, transicao: "dissolve" },
   { ate: 66.5, shot: { src: c("1.15"), movimento: "deriva-dir", intensidade: 0.04, filtro: "brightness(0.78) saturate(0.8)" } },
@@ -52,7 +52,7 @@ const cenas: Cena[] = [
   { ate: 76.76, shot: { src: c("1.19"), movimento: "afastar", filtro: "brightness(0.6) contrast(1.1) saturate(0.75)" } },
   { ate: 82.48, shot: { src: c("1.3"), movimento: "deriva-dir", intensidade: 0.05, inicioFonte: 1, filtro: "saturate(0.85)" }, transicao: "mergulhoPreto" },
   { ate: 86.24, shot: { src: c("1.16"), movimento: "parado", filtro: "brightness(0.78) saturate(0.8)" }, transicao: "glitch" },
-  { ate: 90.72, shot: { src: c("1.3"), movimento: "aproximar", inicioFonte: 10, velocidade: 0.98, filtro: "saturate(0.85)" }, transicao: "dissolveLongo" },
+  { ate: 90.72, shot: { src: c("1.3"), movimento: "aproximar", inicioFonte: 9.8, velocidade: 0.98, filtro: "saturate(0.85)" }, transicao: "dissolveLongo" },
   { ate: 96.58, shot: { src: c("1.8"), movimento: "afastar", intensidade: 0.05, inicioFonte: 10, filtro: "brightness(0.75)" }, transicao: "dissolveLongo" },
   { ate: 100.34, shot: { src: c("1.5"), movimento: "afastar", intensidade: 0.05, inicioFonte: 17 }, transicao: "dissolve" },
   { ate: DURACAO_S, shot: { src: c("1.12"), movimento: "aproximar", intensidade: 0.04, filtro: "brightness(0.5) contrast(1.15)" } },
@@ -111,34 +111,40 @@ export const Kepler452b: React.FC = () => {
           { inicio: 82.5, fim: 84.95 },
         ]}
       />
-      <Sfx nome="impacto" em={0.1} volume={0.45} />
-      <Sfx nome="whoosh" em={4.12} volume={0.35} />
-      <Sfx nome="subdrop" em={6.26} volume={0.5} />
-      <Sfx nome="whoosh" em={8.58} volume={0.45} />
-      <Sfx nome="tique" em={9.6} volume={0.4} />
-      <Sfx nome="whoosh-curto" em={15.22} volume={0.35} />
-      <Sfx nome="whoosh" em={22.56} volume={0.35} />
-      <Sfx nome="tique" em={27.5} volume={0.4} />
-      <Sfx nome="flash" em={31.5} volume={0.4} />
-      <Sfx nome="riser" em={35.34} volume={0.45} />
-      <Sfx nome="braam" em={40.38} volume={0.55} />
-      <Sfx nome="subdrop" em={47.64} volume={0.5} />
-      <Sfx nome="whoosh" em={49.32} volume={0.45} />
-      <Sfx nome="tique" em={51.68} volume={0.4} />
-      <Sfx nome="impacto" em={55.82} volume={0.5} />
-      <Sfx nome="whoosh-longo" em={58.14} volume={0.35} />
-      <Sfx nome="whoosh" em={66.5} volume={0.35} />
-      <Sfx nome="tique" em={69.1} volume={0.4} />
-      <Sfx nome="flash" em={71.78} volume={0.4} />
-      <Sfx nome="whoosh" em={76.76} volume={0.35} />
-      <Sfx nome="tique" em={79.9} volume={0.4} />
-      <Sfx nome="riser-curto" em={84.98} volume={0.4} />
-      <Sfx nome="glitch" em={86.24} volume={0.45} />
-      <Sfx nome="glitch" em={89.6} volume={0.45} />
-      <Sfx nome="subdrop" em={89.7} volume={0.55} />
-      <Sfx nome="subdrop" em={97.86} volume={0.3} />
+      {/* transições: versões suaves */}
+      <Sfx nome="impacto-suave" em={0.1} volume={0.4} />
+      <Sfx nome="whoosh-suave" em={8.58} volume={0.3} />
+      <Sfx nome="whoosh-suave" em={15.22} volume={0.2} />
+      <Sfx nome="whoosh-suave" em={22.56} volume={0.2} />
+      <Sfx nome="flash-suave" em={31.5} volume={0.3} />
+      <Sfx nome="whoosh-suave" em={35.34} volume={0.25} />
+      <Sfx nome="braam" em={40.38} volume={0.4} />
+      <Sfx nome="whoosh-suave" em={49.32} volume={0.3} />
+      <Sfx nome="whoosh-suave" em={58.14} volume={0.2} />
+      <Sfx nome="whoosh-suave" em={66.5} volume={0.2} />
+      <Sfx nome="flash-suave" em={71.78} volume={0.3} />
+      <Sfx nome="whoosh-suave" em={76.76} volume={0.2} />
+      <Sfx nome="glitch-suave" em={86.24} volume={0.3} />
+      <Sfx nome="glitch-suave" em={89.6} volume={0.3} />
+      <Sfx nome="subdrop" em={89.7} volume={0.4} />
+
+      {/* textos e contadores: cada um com o seu som */}
+      <Sfx nome="revelar" em={6.26} volume={0.5} />
+      <Sfx nome="revelar" em={9.48} volume={0.3} />
+      <Sfx nome="revelar" em={23.58} volume={0.5} />
+      <Sfx nome="contagem-13" em={27.5} volume={0.45} />
+      <Sfx nome="revelar" em={47.64} volume={0.5} />
+      <Sfx nome="contagem-09" em={51.68} volume={0.45} />
+      <Sfx nome="impacto-suave" em={55.82} volume={0.45} />
+      <Sfx nome="revelar" em={55.82} volume={0.35} />
+      <Sfx nome="revelar" em={64.92} volume={0.5} />
+      <Sfx nome="contagem-12" em={69.1} volume={0.45} />
+      <Sfx nome="revelar" em={75.46} volume={0.45} />
+      <Sfx nome="contagem-09" em={79.9} volume={0.45} />
+      <Sfx nome="revelar" em={89.02} volume={0.45} />
+      <Sfx nome="revelar" em={97.86} volume={0.35} />
       {Array.from({ length: texto.length }, (_, i) =>
-        texto[i] === " " ? null : <Sfx key={i} nome="tecla" em={100.34 + i / CPS} volume={0.22} />,
+        texto[i] === " " ? null : <Sfx key={i} nome="tecla" em={100.34 + i / CPS} volume={0.15} />,
       )}
     </AbsoluteFill>
   );

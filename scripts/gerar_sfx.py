@@ -116,8 +116,64 @@ def drone(d=60.0):
     fade = int(SR * 4); y[:fade] *= np.linspace(0, 1, fade); y[-fade:] *= np.linspace(1, 0, fade)
     return y
 
+# ---------- versões suaves (transições discretas, sem chiado) ----------
+def whoosh_suave(d=1.4):
+    """sopro de ar macio: só graves/médios, ataque lento, cauda com reverb."""
+    n = int(SR * d); tt = np.linspace(0, 1, n)
+    fc = 180 + 1400 * np.exp(-((tt - 0.55) ** 2) / 0.05)
+    y = lp3(noise(n), fc) * np.exp(-((tt - 0.55) ** 2) / 0.07)
+    return reverb(hp(y, 60), 0.35, 1.2)
+
+def flash_suave(d=1.6):
+    """brilho etéreo: acorde de senos com ataque lento, sem ruído."""
+    tt = t(d); e = env(len(tt), 0.18, 1.2, 1.6)
+    y = sum(a * np.sin(2 * np.pi * f * tt) for f, a in ((659.3, 0.5), (987.8, 0.35), (1318.5, 0.2)))
+    return reverb(lp(y * e, 2500), 0.45, 1.6)
+
+def glitch_suave(d=0.3):
+    return lp3(glitch(d), 2500) * env(int(SR * d), 0.01, 0.12)
+
+def impacto_suave(d=2.5):
+    tt = t(d); f = 50 * np.exp(-tt * 3) + 30
+    sub = np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(tt), 0.02, 2.2, 1.5)
+    return reverb(sub, 0.3, 1.8)
+
+def revelar(d=1.6):
+    """entrada de texto: inchaço grave + ar filtrado + brilho leve (pico ~0,3 s)."""
+    tt = t(d); e = np.minimum(1, tt / 0.3) ** 2 * np.exp(-np.maximum(0, tt - 0.3) * 3)
+    sub = np.sin(2 * np.pi * np.cumsum(70 * np.exp(-tt * 1.5) + 45) / SR)
+    ar = lp3(noise(len(tt)), 900) * 0.5
+    bri = sum(np.sin(2 * np.pi * f * tt) for f in (880, 1320)) * 0.06
+    return reverb((sub + ar + bri) * e, 0.4, 1.4)
+
+def clique_macio(d=0.05):
+    tt = t(d)
+    return lp(np.sin(2 * np.pi * 1700 * tt) * np.exp(-tt * 160) + noise(len(tt)) * np.exp(-tt * 300) * 0.4, 4000)
+
+def contagem(dur=1.2, n=26):
+    """ticks de contador acompanhando a desaceleração do número (easing out) + nota final."""
+    tot = dur + 1.2; y = np.zeros(int(SR * tot)); c = clique_macio()
+    for k in range(1, n + 1):
+        x = 1 - (1 - k / n) ** (1 / 4.5)            # inverso de p = 1-(1-x)^4.5
+        i = int(x * dur * SR); a = 0.45 + 0.55 * (1 - k / n)
+        y[i:i + len(c)] += c * a
+    i = int(dur * SR); tt = t(tot - dur)
+    y[i:] += sum(np.sin(2 * np.pi * f * tt) for f in (1046.5, 1568)) * np.exp(-tt * 4) * 0.35
+    return reverb(y, 0.2, 0.8)
+
+def suaves():
+    save("whoosh-suave", whoosh_suave(), -3)
+    save("flash-suave", flash_suave(), -3)
+    save("glitch-suave", glitch_suave(), -3)
+    save("impacto-suave", impacto_suave(), -1)
+    save("revelar", revelar(), -2)
+    for d in (0.9, 1.2, 1.3):
+        save(f"contagem-{int(d*10):02d}", contagem(d), -4)
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
+    if "suaves" in sys.argv:
+        suaves(); sys.exit()
     save("whoosh", whoosh())
     save("whoosh-curto", whoosh(0.45, 600, 8000, 0.5))
     save("whoosh-longo", whoosh(1.8, 200, 4000, 0.65))
