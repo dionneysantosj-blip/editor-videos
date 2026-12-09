@@ -18,6 +18,8 @@ export type ShotProps = {
   velocidade?: number;
   /** enquadramento quando o formato corta a mídia (ex.: "30% 50%") */
   foco?: string;
+  /** ajuste de exposição/cor só deste plano (CSS filter), ex.: "brightness(0.6) saturate(0.8)" */
+  filtro?: string;
 };
 
 const resolve = (src: string) => (src.startsWith("http") ? src : staticFile(src));
@@ -26,7 +28,7 @@ const resolve = (src: string) => (src.startsWith("http") ? src : staticFile(src)
  * Um plano de B-roll com movimento "Ken Burns" suave. Funciona para imagem e vídeo,
  * no 16:9 e no 9:16 (preenche cortando, com ponto de foco ajustável).
  */
-export const Shot: React.FC<ShotProps> = ({ src, tipo, movimento = "aproximar", intensidade = 0.07, inicioFonte = 0, velocidade = 1, foco = "50% 50%" }) => {
+export const Shot: React.FC<ShotProps> = ({ src, tipo, movimento = "aproximar", intensidade = 0.07, inicioFonte = 0, velocidade = 1, foco = "50% 50%", filtro }) => {
   const frame = useCurrentFrame();
   const { durationInFrames, fps } = useVideoConfig();
   const t = interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.45, 0, 0.55, 1) });
@@ -49,7 +51,7 @@ export const Shot: React.FC<ShotProps> = ({ src, tipo, movimento = "aproximar", 
   const estiloMidia: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: foco };
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
-      <AbsoluteFill style={{ scale: String(scale), translate: `${x}% ${y}%` }}>
+      <AbsoluteFill style={{ scale: String(scale), translate: `${x}% ${y}%`, filter: filtro }}>
         {ehVideo ? (
           <Video src={resolve(src)} trimBefore={Math.round(inicioFonte * fps)} playbackRate={velocidade} muted style={estiloMidia} />
         ) : (
