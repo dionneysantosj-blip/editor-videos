@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Caption } from "@remotion/captions";
 import legendasJson from "../../../public/projetos/video-2-escala-kardashev/legendas.json";
+import legendasRevisadasJson from "../../../public/projetos/video-2-escala-kardashev/legendas-revisadas.json";
 import {
   cores,
   FilmLook,
@@ -12,6 +13,7 @@ import {
   Rotulo,
   TituloCapitulo,
   MaquinaEscrever,
+  Legendas,
   Sfx,
   Narracao,
   Trilha,
@@ -21,6 +23,8 @@ import { FotoSagan, ReguaKardashev } from "./CenaSagan";
 const P = "projetos/video-2-escala-kardashev";
 const c = (n: number) => `${P}/cenas-hd/${n}.mp4`;
 const legendas = legendasJson as Caption[];
+/** texto revisado (ortografia/pontuação do roteiro) com os tempos da fala */
+const legendasRevisadas = legendasRevisadasJson as Caption[];
 
 export const DURACAO_S = 141;
 
@@ -103,7 +107,7 @@ export const EscalaKardashev: React.FC = () => {
       <Em de={18.38} ate={21.9} nome="0,7"><Contador ate={0.7} casas={1} legenda="nota da humanidade" duracaoContagem={0.9} /></Em>
       <Em de={27.26} ate={29.2} nome="SILÊNCIO"><PalavraImpacto palavra="silêncio" cor={branco} escala={0.8} /></Em>
       <Em de={36.6} ate={40.88} nome="régua Kardashev"><ReguaKardashev desenhaEm={1.6} desenhaAte={2.7} marcadorEm={3.4} /></Em>
-      <Em de={37.7} ate={40.85} nome="rótulo Sagan"><Rotulo titulo="Carl Sagan" linha2="astrônomo · 1934–1996" x={7} y={82} /></Em>
+      <Em de={37.7} ate={40.85} nome="rótulo Sagan"><Rotulo titulo="Carl Sagan" linha2="astrônomo · 1934–1996" x={7} y={77} /></Em>
       <Em de={42.16} ate={45.95} nome="0,01%"><PalavraImpacto palavra="0,01%" abaixo="da luz do Sol" /></Em>
       <Em de={46.12} ate={49.1} nome="TIPO I"><TituloCapitulo titulo="Tipo I" subtitulo="civilização planetária" /></Em>
       <Em de={51.98} ate={52.72} nome="LUZ"><PalavraImpacto palavra="luz" cor={branco} escala={0.85} /></Em>
@@ -125,6 +129,9 @@ export const EscalaKardashev: React.FC = () => {
       <Em de={120.86} ate={123.3} nome="3 algo apaga"><PalavraImpacto palavra="algo os apaga" acima="3" escala={0.8} /></Em>
       <Em de={123.9} ate={125.7} nome="GRANDE FILTRO"><TituloCapitulo titulo="O Grande Filtro" /></Em>
       <Em de={134.7} ate={DURACAO_S} nome="pergunta final"><MaquinaEscrever texto={cta} cps={CPS} tamanho={52} /></Em>
+
+      {/* ---- legenda cinematográfica (parte inferior) ---- */}
+      <Legendas legendas={legendasRevisadas} msPorBloco={1800} tamanho={40} peso={500} deslocamento={416} ocultar={[{ inicio: 134.5, fim: 138.0 }]} />
 
       {/* ---- áudio ---- */}
       <Narracao src={`${P}/narracao.mp3`} />

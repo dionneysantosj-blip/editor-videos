@@ -19,11 +19,15 @@ export type LegendasProps = {
   ocultar?: { inicio: number; fim: number }[];
   /** deslocamento vertical extra (px), positivo desce */
   deslocamento?: number;
+  /** tamanho da fonte em px (base 1080p); padrão 46 (blocos) / 56 (palavra) */
+  tamanho?: number;
+  /** peso da fonte; padrão 600 (blocos) / 700 (palavra). "Legenda de cinema": 500 */
+  peso?: number;
 };
 
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
 
-export const Legendas: React.FC<LegendasProps> = ({ legendas, modo = "blocos", msPorBloco = 900, cor = cores.branco, destaques = [], ocultar = [], deslocamento = 0 }) => {
+export const Legendas: React.FC<LegendasProps> = ({ legendas, modo = "blocos", msPorBloco = 900, cor = cores.branco, destaques = [], ocultar = [], deslocamento = 0, tamanho, peso }) => {
   const { fps } = useVideoConfig();
   const { pages } = useMemo(() => {
     // quebra o bloco no fim de frase (. ? ! :) e em pausas > 300 ms, para a legenda respirar com a fala
@@ -52,7 +56,7 @@ export const Legendas: React.FC<LegendasProps> = ({ legendas, modo = "blocos", m
         if (dur <= 0) return null;
         return (
           <Sequence key={i} from={startFrame} durationInFrames={dur} name={`legenda ${page.text.trim()}`}>
-            <Pagina page={page} modo={modo} cor={cor} destaqueSet={destaqueSet} deslocamento={deslocamento} />
+            <Pagina page={page} modo={modo} cor={cor} destaqueSet={destaqueSet} deslocamento={deslocamento} tamanhoPx={tamanho} peso={peso} />
           </Sequence>
         );
       })}
@@ -60,7 +64,7 @@ export const Legendas: React.FC<LegendasProps> = ({ legendas, modo = "blocos", m
   );
 };
 
-const Pagina: React.FC<{ page: TikTokPage; modo: "blocos" | "palavra"; cor: string; destaqueSet: Set<string>; deslocamento: number }> = ({ page, modo, cor, destaqueSet, deslocamento }) => {
+const Pagina: React.FC<{ page: TikTokPage; modo: "blocos" | "palavra"; cor: string; destaqueSet: Set<string>; deslocamento: number; tamanhoPx?: number; peso?: number }> = ({ page, modo, cor, destaqueSet, deslocamento, tamanhoPx, peso }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const { u, linhaLegenda, larguraTexto, vertical } = useFormato();
@@ -70,7 +74,7 @@ const Pagina: React.FC<{ page: TikTokPage; modo: "blocos" | "palavra"; cor: stri
   const op = interpolate(frame, [0, ent, saiIni, Math.max(saiIni + 0.5, durationInFrames)], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const blur = interpolate(frame, [0, entrada], [8, 0], { extrapolateRight: "clamp", easing: Easing.bezier(0.16, 1, 0.3, 1) });
   const sobe = interpolate(frame, [0, entrada + 4], [u(10), 0], { extrapolateRight: "clamp", easing: Easing.bezier(0.16, 1, 0.3, 1) });
-  const tamanho = modo === "palavra" ? u(vertical ? 64 : 56) : u(vertical ? 58 : 46);
+  const tamanho = tamanhoPx ? u(tamanhoPx) : modo === "palavra" ? u(vertical ? 64 : 56) : u(vertical ? 58 : 46);
   return (
     <div
       style={{
@@ -88,7 +92,7 @@ const Pagina: React.FC<{ page: TikTokPage; modo: "blocos" | "palavra"; cor: stri
           maxWidth: larguraTexto,
           textAlign: "center",
           fontFamily: fonteLegenda,
-          fontWeight: modo === "palavra" ? 700 : 600,
+          fontWeight: peso ?? (modo === "palavra" ? 700 : 600),
           fontSize: tamanho,
           lineHeight: 1.15,
           color: cor,
