@@ -89,6 +89,14 @@ const cenas: Cena[] = [
   { ate: DURACAO_S, shot: { src: `${P}/preto.png`, tipo: "imagem", movimento: "parado" } },
 ];
 
+/** trechos com lettering na tela: a legenda inferior some (o lettering maior prevalece) */
+const LETTERING = [
+  [7.06, 11.2], [18.38, 21.9], [27.26, 29.2], [36.6, 40.88], [42.16, 45.95], [46.12, 49.1],
+  [51.98, 55.3], [59.06, 61.5], [62.4, 65.3], [69.54, 71.2], [75.74, 77.25], [83.42, 86.85],
+  [86.92, 89.8], [90.8, 92.95], [110.86, 113.3], [113.7, 114.55], [117.2, 118.1], [119.0, 120.3],
+  [120.86, 123.3], [123.9, 125.7], [134.7, DURACAO_S],
+].map(([inicio, fim]) => ({ inicio, fim }));
+
 const cta = "E você, acha que já passamos pelo filtro?";
 const CPS = 14;
 const branco = cores.branco;
@@ -131,7 +139,7 @@ export const EscalaKardashev: React.FC = () => {
       <Em de={134.7} ate={DURACAO_S} nome="pergunta final"><MaquinaEscrever texto={cta} cps={CPS} tamanho={52} /></Em>
 
       {/* ---- legenda cinematográfica (parte inferior) ---- */}
-      <Legendas legendas={legendasRevisadas} msPorBloco={1800} tamanho={40} peso={500} deslocamento={416} ocultar={[{ inicio: 134.5, fim: 138.0 }]} />
+      <Legendas legendas={legendasRevisadas} msPorBloco={1800} tamanho={40} peso={500} deslocamento={416} ocultar={LETTERING} />
 
       {/* ---- áudio ---- */}
       <Narracao src={`${P}/narracao.mp3`} />

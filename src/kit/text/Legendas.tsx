@@ -46,11 +46,17 @@ export const Legendas: React.FC<LegendasProps> = ({ legendas, modo = "blocos", m
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {pages.map((page, i) => {
         const prox = pages[i + 1];
-        const ini = page.startMs / 1000;
-        if (ocultar.some((o) => ini >= o.inicio && ini < o.fim)) return null;
-        const startFrame = Math.round(ini * fps);
         const fimMs = Math.min(prox ? prox.startMs : Infinity, page.startMs + maxMs);
-        const corte = ocultar.find((o) => o.inicio * 1000 > page.startMs && o.inicio * 1000 < fimMs);
+        // se a página começa durante um trecho oculto, ela só aparece quando o trecho termina (se ainda houver fala)
+        let ini = page.startMs / 1000;
+        for (let k = 0; k < ocultar.length; k++) {
+          const o = ocultar.find((x) => ini >= x.inicio && ini < x.fim);
+          if (!o) break;
+          ini = o.fim;
+        }
+        if (ini * 1000 >= fimMs - 250) return null;
+        const startFrame = Math.round(ini * fps);
+        const corte = ocultar.find((o) => o.inicio > ini && o.inicio * 1000 < fimMs);
         const endFrame = Math.round(((corte ? corte.inicio * 1000 : fimMs) / 1000) * fps);
         const dur = endFrame - startFrame;
         if (dur <= 0) return null;
