@@ -17,25 +17,25 @@ A quarenta anos-luz daqui, existe um mundo do tamanho da Terra… onde o Sol nun
 O nome dele é TRAPPIST-1e. E ele pode ser o lugar mais parecido com a nossa casa que já encontramos.
 
 **[A DESCOBERTA]**
-Em 2017, a NASA revelou um sistema com sete planetas rochosos girando em torno de uma única estrela. Sete.
-Mas um deles chamou mais atenção que todos os outros.
+Em 2017, a NASA revelou sete planetas rochosos girando em volta de uma única estrela.
+Mas um deles chamou mais atenção que todos.
 
 **[O GÊMEO]**
 O TRAPPIST-1e tem quase o mesmo tamanho da Terra. É rochoso. E fica na faixa exata onde a água poderia existir em estado líquido.
-Quarenta anos-luz parece muito… mas, no universo, isso é praticamente a casa do vizinho.
+Quarenta anos-luz parece muito… mas, no universo, é a casa do vizinho.
 
 **[O ESTRANHO]**
-Só que nada lá funciona como aqui. A estrela dele é uma anã vermelha, pouco maior que Júpiter e bem mais fria que o Sol. Por isso, o planeta orbita colado nela: um ano inteiro dura só seis dias.
-E, de tão perto, ele provavelmente ficou travado: um lado vive num dia eterno… o outro, numa noite que nunca acaba.
-E se você olhasse para o céu de lá, veria os planetas vizinhos, às vezes, maiores que a Lua.
+Só que nada lá funciona como aqui. A estrela é uma anã vermelha, pouco maior que Júpiter e bem mais fria que o Sol. Por isso, o planeta gira colado nela: um ano inteiro dura seis dias.
+E, de tão perto, ele provavelmente ficou travado: um lado vive num dia eterno… o outro, numa noite sem fim.
+No céu de lá, os planetas vizinhos às vezes parecem maiores que a Lua.
 
 **[O MISTÉRIO]**
-Mas existe uma pergunta que ninguém conseguiu responder: ele tem ar?
-Em 2025, o telescópio James Webb apontou para ele pela primeira vez. Descartou alguns tipos de atmosfera… mas não todos. A porta continua aberta.
+Mas a grande pergunta continua: ele tem ar?
+Em 2025, o telescópio James Webb olhou para ele pela primeira vez. Descartou alguns tipos de atmosfera… mas não todos.
 
 **[A VIRADA]**
-E tem um detalhe que muda tudo. Quando o nosso Sol morrer, daqui a bilhões de anos, essa pequena estrela vermelha ainda vai continuar brilhando… por trilhões.
-Talvez o futuro da vida no universo não esteja num sol como o nosso. Mas num mundo de luz vermelha, a quarenta anos-luz daqui… esperando.
+E tem um detalhe que muda tudo. Quando o nosso Sol morrer, essa pequena estrela vermelha ainda vai brilhar… por trilhões de anos.
+Talvez o futuro da vida não esteja num sol como o nosso. Mas num mundo de luz vermelha… esperando.
 
 **[CTA]**
 Você moraria num planeta onde o Sol nunca se põe? Comenta aqui.
