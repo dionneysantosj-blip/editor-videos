@@ -2,7 +2,6 @@ import React from "react";
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Caption } from "@remotion/captions";
 import legendasJson from "../../../public/projetos/video-3-trappist-1e/legendas-ajustadas.json";
-import legendasRevisadasJson from "../../../public/projetos/video-3-trappist-1e/legendas-revisadas.json";
 import {
   cores,
   FilmLook,
@@ -12,7 +11,6 @@ import {
   Contador,
   Rotulo,
   TituloCapitulo,
-  Legendas,
   Sfx,
   Narracao,
   Trilha,
@@ -27,7 +25,6 @@ import {
 const P = "projetos/video-3-trappist-1e";
 const c = (n: number) => `${P}/cenas-hd/${String(n).padStart(2, "0")}.mp4`;
 const legendas = legendasJson as Caption[];
-const legendasRevisadas = legendasRevisadasJson as Caption[];
 
 export const DURACAO_S = 87.5;
 
@@ -96,8 +93,8 @@ const cenas: Cena[] = [
   { ate: DURACAO_S, shot: { src: c(24), movimento: "aproximar", intensidade: 0.04, filtro: claro(0.85) } },
 ];
 
-/** trechos com lettering na tela: a legenda inferior some (o lettering prevalece) */
-const LETTERING = [
+/** trechos com lettering na tela (referência para a legenda manual) */
+export const LETTERING = [
   [4.06, 6.1], [7.04, 10.4], [12.38, 14.3], [14.44, 17.9], [21.1, 23.95], [25.66, 28.7], [28.78, 31.05],
   [35.7, 40.3], [43.0, 45.0], [48.9, 50.0], [50.64, 51.95], [57.6, 59.05], [60.9, 63.7], [66.75, 70.15],
   [74.76, 76.3],
@@ -131,8 +128,7 @@ export const Trappist1e: React.FC = () => {
       <Em de={67.55} ate={70.15} nome="UM DETALHE QUE MUDA TUDO"><PalavraImpacto palavra="um detalhe" abaixo="que muda tudo" cor={branco} escala={0.85} /></Em>
       <Em de={74.76} ate={76.3} nome="TRILHÕES DE ANOS"><PalavraImpacto palavra="trilhões de anos" escala={0.8} /></Em>
 
-      {/* ---- legenda cinematográfica (parte inferior) ---- */}
-      <Legendas legendas={legendasRevisadas} msPorBloco={1800} tamanho={40} peso={500} deslocamento={416} ocultar={LETTERING} />
+      {/* legenda inferior removida a pedido (o usuário fará manualmente) */}
 
       {/* ---- áudio ---- */}
       <Narracao src={`${P}/narracao.mp3`} />
