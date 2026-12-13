@@ -16,3 +16,4 @@ export * from "./transitions";
 export * from "./audio/Som";
 export * from "./Montagem";
 export * from "./util";
+export * from "./text/LetteringEmpilhado";

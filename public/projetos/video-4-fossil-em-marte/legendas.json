@@ -1,0 +1,1829 @@
+[
+ {
+  "text": "Se",
+  "startMs": 0,
+  "endMs": 220,
+  "timestampMs": 110,
+  "confidence": 0.761
+ },
+ {
+  "text": " a",
+  "startMs": 220,
+  "endMs": 300,
+  "timestampMs": 260,
+  "confidence": 0.995
+ },
+ {
+  "text": " NASA",
+  "startMs": 300,
+  "endMs": 480,
+  "timestampMs": 390,
+  "confidence": 0.985
+ },
+ {
+  "text": " confirmar",
+  "startMs": 480,
+  "endMs": 1140,
+  "timestampMs": 810,
+  "confidence": 0.993
+ },
+ {
+  "text": " um",
+  "startMs": 1140,
+  "endMs": 1320,
+  "timestampMs": 1230,
+  "confidence": 0.985
+ },
+ {
+  "text": " único",
+  "startMs": 1320,
+  "endMs": 1700,
+  "timestampMs": 1510,
+  "confidence": 0.994
+ },
+ {
+  "text": " fóssil",
+  "startMs": 1700,
+  "endMs": 2300,
+  "timestampMs": 2000,
+  "confidence": 0.897
+ },
+ {
+  "text": " de",
+  "startMs": 2300,
+  "endMs": 2440,
+  "timestampMs": 2370,
+  "confidence": 0.995
+ },
+ {
+  "text": " micróbio",
+  "startMs": 2440,
+  "endMs": 2980,
+  "timestampMs": 2710,
+  "confidence": 0.847
+ },
+ {
+  "text": " em",
+  "startMs": 2980,
+  "endMs": 3140,
+  "timestampMs": 3060,
+  "confidence": 0.893
+ },
+ {
+  "text": " Marte,",
+  "startMs": 3140,
+  "endMs": 3680,
+  "timestampMs": 3410,
+  "confidence": 0.962
+ },
+ {
+  "text": " a",
+  "startMs": 4120,
+  "endMs": 4260,
+  "timestampMs": 4190,
+  "confidence": 0.979
+ },
+ {
+  "text": " notícia",
+  "startMs": 4260,
+  "endMs": 4600,
+  "timestampMs": 4430,
+  "confidence": 0.993
+ },
+ {
+  "text": " mais",
+  "startMs": 4600,
+  "endMs": 5140,
+  "timestampMs": 4870,
+  "confidence": 0.999
+ },
+ {
+  "text": " esperada",
+  "startMs": 5140,
+  "endMs": 5740,
+  "timestampMs": 5440,
+  "confidence": 0.997
+ },
+ {
+  "text": " da",
+  "startMs": 5740,
+  "endMs": 5880,
+  "timestampMs": 5810,
+  "confidence": 0.996
+ },
+ {
+  "text": " ciência",
+  "startMs": 5880,
+  "endMs": 6400,
+  "timestampMs": 6140,
+  "confidence": 0.987
+ },
+ {
+  "text": " pode",
+  "startMs": 6400,
+  "endMs": 6760,
+  "timestampMs": 6580,
+  "confidence": 0.991
+ },
+ {
+  "text": " virar",
+  "startMs": 6760,
+  "endMs": 7180,
+  "timestampMs": 6970,
+  "confidence": 0.998
+ },
+ {
+  "text": " a",
+  "startMs": 7180,
+  "endMs": 7220,
+  "timestampMs": 7200,
+  "confidence": 0.997
+ },
+ {
+  "text": " pior",
+  "startMs": 7220,
+  "endMs": 7660,
+  "timestampMs": 7440,
+  "confidence": 0.991
+ },
+ {
+  "text": " notícia",
+  "startMs": 7660,
+  "endMs": 8380,
+  "timestampMs": 8020,
+  "confidence": 0.997
+ },
+ {
+  "text": " da",
+  "startMs": 8380,
+  "endMs": 8560,
+  "timestampMs": 8470,
+  "confidence": 0.981
+ },
+ {
+  "text": " nossa",
+  "startMs": 8560,
+  "endMs": 8740,
+  "timestampMs": 8650,
+  "confidence": 0.985
+ },
+ {
+  "text": " história.",
+  "startMs": 8740,
+  "endMs": 9200,
+  "timestampMs": 8970,
+  "confidence": 0.995
+ },
+ {
+  "text": " Parece",
+  "startMs": 9720,
+  "endMs": 10100,
+  "timestampMs": 9910,
+  "confidence": 0.954
+ },
+ {
+  "text": " loucura.",
+  "startMs": 10100,
+  "endMs": 10680,
+  "timestampMs": 10390,
+  "confidence": 0.996
+ },
+ {
+  "text": " Encontrar",
+  "startMs": 11220,
+  "endMs": 11680,
+  "timestampMs": 11450,
+  "confidence": 0.983
+ },
+ {
+  "text": " vida",
+  "startMs": 11680,
+  "endMs": 12040,
+  "timestampMs": 11860,
+  "confidence": 0.994
+ },
+ {
+  "text": " fora",
+  "startMs": 12040,
+  "endMs": 12340,
+  "timestampMs": 12190,
+  "confidence": 0.998
+ },
+ {
+  "text": " da",
+  "startMs": 12340,
+  "endMs": 12540,
+  "timestampMs": 12440,
+  "confidence": 0.992
+ },
+ {
+  "text": " Terra",
+  "startMs": 12540,
+  "endMs": 12880,
+  "timestampMs": 12710,
+  "confidence": 0.877
+ },
+ {
+  "text": " seria",
+  "startMs": 12880,
+  "endMs": 13160,
+  "timestampMs": 13020,
+  "confidence": 0.979
+ },
+ {
+  "text": " a",
+  "startMs": 13160,
+  "endMs": 13380,
+  "timestampMs": 13270,
+  "confidence": 0.994
+ },
+ {
+  "text": " maior",
+  "startMs": 13380,
+  "endMs": 13740,
+  "timestampMs": 13560,
+  "confidence": 0.998
+ },
+ {
+  "text": " descoberta",
+  "startMs": 13740,
+  "endMs": 14480,
+  "timestampMs": 14110,
+  "confidence": 0.991
+ },
+ {
+  "text": " de",
+  "startMs": 14480,
+  "endMs": 14640,
+  "timestampMs": 14560,
+  "confidence": 0.998
+ },
+ {
+  "text": " todos",
+  "startMs": 14640,
+  "endMs": 14980,
+  "timestampMs": 14810,
+  "confidence": 0.998
+ },
+ {
+  "text": " os",
+  "startMs": 14980,
+  "endMs": 15340,
+  "timestampMs": 15160,
+  "confidence": 0.994
+ },
+ {
+  "text": " tempos,",
+  "startMs": 15340,
+  "endMs": 15780,
+  "timestampMs": 15560,
+  "confidence": 0.998
+ },
+ {
+  "text": " e",
+  "startMs": 16120,
+  "endMs": 16380,
+  "timestampMs": 16250,
+  "confidence": 0.995
+ },
+ {
+  "text": " nunca",
+  "startMs": 16380,
+  "endMs": 16720,
+  "timestampMs": 16550,
+  "confidence": 0.999
+ },
+ {
+  "text": " estivermos",
+  "startMs": 16720,
+  "endMs": 17340,
+  "timestampMs": 17030,
+  "confidence": 0.673
+ },
+ {
+  "text": " tão",
+  "startMs": 17340,
+  "endMs": 17580,
+  "timestampMs": 17460,
+  "confidence": 0.996
+ },
+ {
+  "text": " perto.",
+  "startMs": 17580,
+  "endMs": 17980,
+  "timestampMs": 17780,
+  "confidence": 0.998
+ },
+ {
+  "text": " Em",
+  "startMs": 18560,
+  "endMs": 18720,
+  "timestampMs": 18640,
+  "confidence": 0.992
+ },
+ {
+  "text": " 2025,",
+  "startMs": 18720,
+  "endMs": 19440,
+  "timestampMs": 19080,
+  "confidence": 0.979
+ },
+ {
+  "text": " a",
+  "startMs": 19840,
+  "endMs": 20080,
+  "timestampMs": 19960,
+  "confidence": 0.997
+ },
+ {
+  "text": " NASA",
+  "startMs": 20080,
+  "endMs": 20360,
+  "timestampMs": 20220,
+  "confidence": 0.996
+ },
+ {
+  "text": " revelou",
+  "startMs": 20360,
+  "endMs": 20840,
+  "timestampMs": 20600,
+  "confidence": 0.998
+ },
+ {
+  "text": " que",
+  "startMs": 20840,
+  "endMs": 20980,
+  "timestampMs": 20910,
+  "confidence": 0.999
+ },
+ {
+  "text": " uma",
+  "startMs": 20980,
+  "endMs": 21140,
+  "timestampMs": 21060,
+  "confidence": 0.992
+ },
+ {
+  "text": " rocha",
+  "startMs": 21140,
+  "endMs": 21520,
+  "timestampMs": 21330,
+  "confidence": 0.86
+ },
+ {
+  "text": " de",
+  "startMs": 21520,
+  "endMs": 21660,
+  "timestampMs": 21590,
+  "confidence": 0.997
+ },
+ {
+  "text": " Marte",
+  "startMs": 21660,
+  "endMs": 22120,
+  "timestampMs": 21890,
+  "confidence": 0.998
+ },
+ {
+  "text": " guarda",
+  "startMs": 22120,
+  "endMs": 22480,
+  "timestampMs": 22300,
+  "confidence": 0.985
+ },
+ {
+  "text": " o",
+  "startMs": 22480,
+  "endMs": 22540,
+  "timestampMs": 22510,
+  "confidence": 0.997
+ },
+ {
+  "text": " sinal",
+  "startMs": 22540,
+  "endMs": 22760,
+  "timestampMs": 22650,
+  "confidence": 0.999
+ },
+ {
+  "text": " mais",
+  "startMs": 22760,
+  "endMs": 23200,
+  "timestampMs": 22980,
+  "confidence": 0.998
+ },
+ {
+  "text": " forte",
+  "startMs": 23200,
+  "endMs": 23680,
+  "timestampMs": 23440,
+  "confidence": 0.997
+ },
+ {
+  "text": " de",
+  "startMs": 23680,
+  "endMs": 23920,
+  "timestampMs": 23800,
+  "confidence": 0.975
+ },
+ {
+  "text": " vida",
+  "startMs": 23920,
+  "endMs": 24120,
+  "timestampMs": 24020,
+  "confidence": 0.999
+ },
+ {
+  "text": " antiga",
+  "startMs": 24120,
+  "endMs": 24580,
+  "timestampMs": 24350,
+  "confidence": 0.996
+ },
+ {
+  "text": " que",
+  "startMs": 24580,
+  "endMs": 24780,
+  "timestampMs": 24680,
+  "confidence": 0.995
+ },
+ {
+  "text": " já",
+  "startMs": 24780,
+  "endMs": 25040,
+  "timestampMs": 24910,
+  "confidence": 0.997
+ },
+ {
+  "text": " encontramos.",
+  "startMs": 25040,
+  "endMs": 25620,
+  "timestampMs": 25330,
+  "confidence": 0.975
+ },
+ {
+  "text": " Só",
+  "startMs": 26140,
+  "endMs": 26500,
+  "timestampMs": 26320,
+  "confidence": 0.179
+ },
+ {
+  "text": " que",
+  "startMs": 26500,
+  "endMs": 26640,
+  "timestampMs": 26570,
+  "confidence": 0.997
+ },
+ {
+  "text": " o",
+  "startMs": 26640,
+  "endMs": 26700,
+  "timestampMs": 26670,
+  "confidence": 0.993
+ },
+ {
+  "text": " filósofo",
+  "startMs": 26700,
+  "endMs": 27180,
+  "timestampMs": 26940,
+  "confidence": 0.978
+ },
+ {
+  "text": " Nick",
+  "startMs": 27180,
+  "endMs": 27460,
+  "timestampMs": 27320,
+  "confidence": 0.959
+ },
+ {
+  "text": " Bostrom",
+  "startMs": 27460,
+  "endMs": 28040,
+  "timestampMs": 27750,
+  "confidence": 0.944
+ },
+ {
+  "text": " torce",
+  "startMs": 28040,
+  "endMs": 28560,
+  "timestampMs": 28300,
+  "confidence": 0.987
+ },
+ {
+  "text": " para",
+  "startMs": 28560,
+  "endMs": 28780,
+  "timestampMs": 28670,
+  "confidence": 0.996
+ },
+ {
+  "text": " que",
+  "startMs": 28780,
+  "endMs": 28920,
+  "timestampMs": 28850,
+  "confidence": 0.995
+ },
+ {
+  "text": " Marte",
+  "startMs": 28920,
+  "endMs": 29300,
+  "timestampMs": 29110,
+  "confidence": 0.835
+ },
+ {
+  "text": " esteja",
+  "startMs": 29300,
+  "endMs": 29680,
+  "timestampMs": 29490,
+  "confidence": 0.996
+ },
+ {
+  "text": " completamente",
+  "startMs": 29680,
+  "endMs": 30540,
+  "timestampMs": 30110,
+  "confidence": 0.992
+ },
+ {
+  "text": " morto.",
+  "startMs": 30540,
+  "endMs": 31200,
+  "timestampMs": 30870,
+  "confidence": 0.995
+ },
+ {
+  "text": " O",
+  "startMs": 31680,
+  "endMs": 31840,
+  "timestampMs": 31760,
+  "confidence": 0.983
+ },
+ {
+  "text": " motivo",
+  "startMs": 31840,
+  "endMs": 32160,
+  "timestampMs": 32000,
+  "confidence": 0.997
+ },
+ {
+  "text": " é",
+  "startMs": 32160,
+  "endMs": 32520,
+  "timestampMs": 32340,
+  "confidence": 0.996
+ },
+ {
+  "text": " uma",
+  "startMs": 32520,
+  "endMs": 32640,
+  "timestampMs": 32580,
+  "confidence": 0.997
+ },
+ {
+  "text": " pergunta",
+  "startMs": 32640,
+  "endMs": 33020,
+  "timestampMs": 32830,
+  "confidence": 0.998
+ },
+ {
+  "text": " que",
+  "startMs": 33020,
+  "endMs": 33340,
+  "timestampMs": 33180,
+  "confidence": 0.996
+ },
+ {
+  "text": " Enrico",
+  "startMs": 33340,
+  "endMs": 33700,
+  "timestampMs": 33520,
+  "confidence": 0.714
+ },
+ {
+  "text": " Fermi",
+  "startMs": 33700,
+  "endMs": 34280,
+  "timestampMs": 33990,
+  "confidence": 0.919
+ },
+ {
+  "text": " fez",
+  "startMs": 34280,
+  "endMs": 34460,
+  "timestampMs": 34370,
+  "confidence": 0.997
+ },
+ {
+  "text": " em",
+  "startMs": 34460,
+  "endMs": 34720,
+  "timestampMs": 34590,
+  "confidence": 0.999
+ },
+ {
+  "text": " 1950.",
+  "startMs": 34720,
+  "endMs": 35540,
+  "timestampMs": 35130,
+  "confidence": 0.99
+ },
+ {
+  "text": " Se",
+  "startMs": 36760,
+  "endMs": 36920,
+  "timestampMs": 36840,
+  "confidence": 0.813
+ },
+ {
+  "text": " o",
+  "startMs": 36920,
+  "endMs": 37020,
+  "timestampMs": 36970,
+  "confidence": 0.99
+ },
+ {
+  "text": " universo",
+  "startMs": 37020,
+  "endMs": 37360,
+  "timestampMs": 37190,
+  "confidence": 0.955
+ },
+ {
+  "text": " está",
+  "startMs": 37360,
+  "endMs": 37700,
+  "timestampMs": 37530,
+  "confidence": 0.995
+ },
+ {
+  "text": " cheio",
+  "startMs": 37700,
+  "endMs": 38180,
+  "timestampMs": 37940,
+  "confidence": 0.996
+ },
+ {
+  "text": " de",
+  "startMs": 38180,
+  "endMs": 38280,
+  "timestampMs": 38230,
+  "confidence": 0.997
+ },
+ {
+  "text": " estrelas,",
+  "startMs": 38280,
+  "endMs": 38880,
+  "timestampMs": 38580,
+  "confidence": 0.995
+ },
+ {
+  "text": " onde",
+  "startMs": 39280,
+  "endMs": 39500,
+  "timestampMs": 39390,
+  "confidence": 0.992
+ },
+ {
+  "text": " está",
+  "startMs": 39500,
+  "endMs": 39760,
+  "timestampMs": 39630,
+  "confidence": 0.996
+ },
+ {
+  "text": " todo",
+  "startMs": 39760,
+  "endMs": 39960,
+  "timestampMs": 39860,
+  "confidence": 0.999
+ },
+ {
+  "text": " mundo?",
+  "startMs": 39960,
+  "endMs": 40240,
+  "timestampMs": 40100,
+  "confidence": 0.951
+ },
+ {
+  "text": " Os",
+  "startMs": 40940,
+  "endMs": 41080,
+  "timestampMs": 41010,
+  "confidence": 0.943
+ },
+ {
+  "text": " cientistas",
+  "startMs": 41080,
+  "endMs": 41600,
+  "timestampMs": 41340,
+  "confidence": 0.988
+ },
+ {
+  "text": " chamam",
+  "startMs": 41600,
+  "endMs": 42060,
+  "timestampMs": 41830,
+  "confidence": 0.995
+ },
+ {
+  "text": " a",
+  "startMs": 42060,
+  "endMs": 42160,
+  "timestampMs": 42110,
+  "confidence": 0.955
+ },
+ {
+  "text": " resposta",
+  "startMs": 42160,
+  "endMs": 42480,
+  "timestampMs": 42320,
+  "confidence": 0.996
+ },
+ {
+  "text": " mais",
+  "startMs": 42480,
+  "endMs": 42980,
+  "timestampMs": 42730,
+  "confidence": 0.991
+ },
+ {
+  "text": " provável",
+  "startMs": 42980,
+  "endMs": 43580,
+  "timestampMs": 43280,
+  "confidence": 0.996
+ },
+ {
+  "text": " de",
+  "startMs": 43580,
+  "endMs": 43800,
+  "timestampMs": 43690,
+  "confidence": 0.977
+ },
+ {
+  "text": " grande",
+  "startMs": 43800,
+  "endMs": 44200,
+  "timestampMs": 44000,
+  "confidence": 0.453
+ },
+ {
+  "text": " filtro,",
+  "startMs": 44200,
+  "endMs": 44800,
+  "timestampMs": 44500,
+  "confidence": 0.952
+ },
+ {
+  "text": " uma",
+  "startMs": 45240,
+  "endMs": 45420,
+  "timestampMs": 45330,
+  "confidence": 0.995
+ },
+ {
+  "text": " barreira",
+  "startMs": 45420,
+  "endMs": 45880,
+  "timestampMs": 45650,
+  "confidence": 0.991
+ },
+ {
+  "text": " que",
+  "startMs": 45880,
+  "endMs": 46040,
+  "timestampMs": 45960,
+  "confidence": 0.994
+ },
+ {
+  "text": " quase",
+  "startMs": 46040,
+  "endMs": 46480,
+  "timestampMs": 46260,
+  "confidence": 0.994
+ },
+ {
+  "text": " nenhuma",
+  "startMs": 46480,
+  "endMs": 46900,
+  "timestampMs": 46690,
+  "confidence": 0.998
+ },
+ {
+  "text": " vida",
+  "startMs": 46900,
+  "endMs": 47380,
+  "timestampMs": 47140,
+  "confidence": 0.999
+ },
+ {
+  "text": " consegue",
+  "startMs": 47380,
+  "endMs": 47780,
+  "timestampMs": 47580,
+  "confidence": 0.998
+ },
+ {
+  "text": " atravessar",
+  "startMs": 47780,
+  "endMs": 48520,
+  "timestampMs": 48150,
+  "confidence": 0.993
+ },
+ {
+  "text": " em",
+  "startMs": 48520,
+  "endMs": 48860,
+  "timestampMs": 48690,
+  "confidence": 0.932
+ },
+ {
+  "text": " algum",
+  "startMs": 48860,
+  "endMs": 49140,
+  "timestampMs": 49000,
+  "confidence": 0.997
+ },
+ {
+  "text": " ponto",
+  "startMs": 49140,
+  "endMs": 49560,
+  "timestampMs": 49350,
+  "confidence": 0.998
+ },
+ {
+  "text": " entre",
+  "startMs": 49560,
+  "endMs": 49860,
+  "timestampMs": 49710,
+  "confidence": 0.991
+ },
+ {
+  "text": " a",
+  "startMs": 49860,
+  "endMs": 49960,
+  "timestampMs": 49910,
+  "confidence": 0.998
+ },
+ {
+  "text": " primeira",
+  "startMs": 49960,
+  "endMs": 50280,
+  "timestampMs": 50120,
+  "confidence": 0.991
+ },
+ {
+  "text": " célula",
+  "startMs": 50280,
+  "endMs": 50880,
+  "timestampMs": 50580,
+  "confidence": 0.989
+ },
+ {
+  "text": " e",
+  "startMs": 50880,
+  "endMs": 51140,
+  "timestampMs": 51010,
+  "confidence": 0.998
+ },
+ {
+  "text": " a",
+  "startMs": 51140,
+  "endMs": 51220,
+  "timestampMs": 51180,
+  "confidence": 0.99
+ },
+ {
+  "text": " conquista",
+  "startMs": 51220,
+  "endMs": 51700,
+  "timestampMs": 51460,
+  "confidence": 0.996
+ },
+ {
+  "text": " das",
+  "startMs": 51700,
+  "endMs": 51920,
+  "timestampMs": 51810,
+  "confidence": 0.992
+ },
+ {
+  "text": " estrelas.",
+  "startMs": 51920,
+  "endMs": 52480,
+  "timestampMs": 52200,
+  "confidence": 0.999
+ },
+ {
+  "text": " O",
+  "startMs": 52480,
+  "endMs": 53180,
+  "timestampMs": 52830,
+  "confidence": 0.102
+ },
+ {
+  "text": " universo",
+  "startMs": 53180,
+  "endMs": 53640,
+  "timestampMs": 53410,
+  "confidence": 0.831
+ },
+ {
+  "text": " tem",
+  "startMs": 53640,
+  "endMs": 53960,
+  "timestampMs": 53800,
+  "confidence": 0.987
+ },
+ {
+  "text": " 13",
+  "startMs": 53960,
+  "endMs": 54460,
+  "timestampMs": 54210,
+  "confidence": 0.981
+ },
+ {
+  "text": " ,8",
+  "startMs": 54460,
+  "endMs": 55160,
+  "timestampMs": 54810,
+  "confidence": 0.991
+ },
+ {
+  "text": " bilhões",
+  "startMs": 55160,
+  "endMs": 55860,
+  "timestampMs": 55510,
+  "confidence": 0.99
+ },
+ {
+  "text": " de",
+  "startMs": 55860,
+  "endMs": 56100,
+  "timestampMs": 55980,
+  "confidence": 0.999
+ },
+ {
+  "text": " anos,",
+  "startMs": 56100,
+  "endMs": 56400,
+  "timestampMs": 56250,
+  "confidence": 0.999
+ },
+ {
+  "text": " tempo",
+  "startMs": 56800,
+  "endMs": 57140,
+  "timestampMs": 56970,
+  "confidence": 0.989
+ },
+ {
+  "text": " de",
+  "startMs": 57140,
+  "endMs": 57280,
+  "timestampMs": 57210,
+  "confidence": 0.994
+ },
+ {
+  "text": " sobra",
+  "startMs": 57280,
+  "endMs": 57780,
+  "timestampMs": 57530,
+  "confidence": 0.988
+ },
+ {
+  "text": " para",
+  "startMs": 57780,
+  "endMs": 58000,
+  "timestampMs": 57890,
+  "confidence": 0.983
+ },
+ {
+  "text": " civilizações",
+  "startMs": 58000,
+  "endMs": 58820,
+  "timestampMs": 58410,
+  "confidence": 0.904
+ },
+ {
+  "text": " se",
+  "startMs": 58820,
+  "endMs": 58960,
+  "timestampMs": 58890,
+  "confidence": 0.992
+ },
+ {
+  "text": " espalhar",
+  "startMs": 58960,
+  "endMs": 59340,
+  "timestampMs": 59150,
+  "confidence": 0.893
+ },
+ {
+  "text": " em",
+  "startMs": 59340,
+  "endMs": 59520,
+  "timestampMs": 59430,
+  "confidence": 0.704
+ },
+ {
+  "text": " pela",
+  "startMs": 59520,
+  "endMs": 59700,
+  "timestampMs": 59610,
+  "confidence": 0.991
+ },
+ {
+  "text": " galáxia",
+  "startMs": 59700,
+  "endMs": 60180,
+  "timestampMs": 59940,
+  "confidence": 0.964
+ },
+ {
+  "text": " inteira,",
+  "startMs": 60180,
+  "endMs": 60740,
+  "timestampMs": 60460,
+  "confidence": 0.995
+ },
+ {
+  "text": " mas",
+  "startMs": 61180,
+  "endMs": 61500,
+  "timestampMs": 61340,
+  "confidence": 0.99
+ },
+ {
+  "text": " quando",
+  "startMs": 61500,
+  "endMs": 62020,
+  "timestampMs": 61760,
+  "confidence": 0.785
+ },
+ {
+  "text": " apontamos",
+  "startMs": 62020,
+  "endMs": 62620,
+  "timestampMs": 62320,
+  "confidence": 0.994
+ },
+ {
+  "text": " os",
+  "startMs": 62620,
+  "endMs": 62820,
+  "timestampMs": 62720,
+  "confidence": 0.976
+ },
+ {
+  "text": " telescópios",
+  "startMs": 62820,
+  "endMs": 63440,
+  "timestampMs": 63130,
+  "confidence": 0.964
+ },
+ {
+  "text": " para",
+  "startMs": 63440,
+  "endMs": 63660,
+  "timestampMs": 63550,
+  "confidence": 0.996
+ },
+ {
+  "text": " o",
+  "startMs": 63660,
+  "endMs": 63800,
+  "timestampMs": 63730,
+  "confidence": 0.998
+ },
+ {
+  "text": " céu,",
+  "startMs": 63800,
+  "endMs": 63960,
+  "timestampMs": 63880,
+  "confidence": 0.982
+ },
+ {
+  "text": " só",
+  "startMs": 64540,
+  "endMs": 64760,
+  "timestampMs": 64650,
+  "confidence": 0.991
+ },
+ {
+  "text": " existe",
+  "startMs": 64760,
+  "endMs": 65120,
+  "timestampMs": 64940,
+  "confidence": 0.996
+ },
+ {
+  "text": " silêncio.",
+  "startMs": 65120,
+  "endMs": 65860,
+  "timestampMs": 65490,
+  "confidence": 0.996
+ },
+ {
+  "text": " E",
+  "startMs": 66340,
+  "endMs": 66600,
+  "timestampMs": 66470,
+  "confidence": 0.935
+ },
+ {
+  "text": " é",
+  "startMs": 66600,
+  "endMs": 66700,
+  "timestampMs": 66650,
+  "confidence": 0.996
+ },
+ {
+  "text": " aqui",
+  "startMs": 66700,
+  "endMs": 67020,
+  "timestampMs": 66860,
+  "confidence": 0.992
+ },
+ {
+  "text": " que",
+  "startMs": 67020,
+  "endMs": 67300,
+  "timestampMs": 67160,
+  "confidence": 0.991
+ },
+ {
+  "text": " um",
+  "startMs": 67300,
+  "endMs": 67420,
+  "timestampMs": 67360,
+  "confidence": 0.98
+ },
+ {
+  "text": " fóssil",
+  "startMs": 67420,
+  "endMs": 67900,
+  "timestampMs": 67660,
+  "confidence": 0.951
+ },
+ {
+  "text": " em",
+  "startMs": 67900,
+  "endMs": 68040,
+  "timestampMs": 67970,
+  "confidence": 0.992
+ },
+ {
+  "text": " Marte",
+  "startMs": 68040,
+  "endMs": 68560,
+  "timestampMs": 68300,
+  "confidence": 0.945
+ },
+ {
+  "text": " vira",
+  "startMs": 68560,
+  "endMs": 68800,
+  "timestampMs": 68680,
+  "confidence": 0.988
+ },
+ {
+  "text": " uma",
+  "startMs": 68800,
+  "endMs": 68900,
+  "timestampMs": 68850,
+  "confidence": 0.995
+ },
+ {
+  "text": " sentença.",
+  "startMs": 68900,
+  "endMs": 69540,
+  "timestampMs": 69220,
+  "confidence": 0.997
+ },
+ {
+  "text": " Se",
+  "startMs": 70100,
+  "endMs": 70320,
+  "timestampMs": 70210,
+  "confidence": 0.995
+ },
+ {
+  "text": " a",
+  "startMs": 70320,
+  "endMs": 70400,
+  "timestampMs": 70360,
+  "confidence": 0.998
+ },
+ {
+  "text": " vida",
+  "startMs": 70400,
+  "endMs": 70560,
+  "timestampMs": 70480,
+  "confidence": 0.999
+ },
+ {
+  "text": " surgiu",
+  "startMs": 70560,
+  "endMs": 71000,
+  "timestampMs": 70780,
+  "confidence": 0.993
+ },
+ {
+  "text": " sozinha,",
+  "startMs": 71000,
+  "endMs": 71680,
+  "timestampMs": 71340,
+  "confidence": 0.998
+ },
+ {
+  "text": " duas",
+  "startMs": 71980,
+  "endMs": 72220,
+  "timestampMs": 72100,
+  "confidence": 0.989
+ },
+ {
+  "text": " vezes,",
+  "startMs": 72220,
+  "endMs": 72700,
+  "timestampMs": 72460,
+  "confidence": 1.0
+ },
+ {
+  "text": " no",
+  "startMs": 72940,
+  "endMs": 73020,
+  "timestampMs": 72980,
+  "confidence": 0.987
+ },
+ {
+  "text": " mesmo",
+  "startMs": 73020,
+  "endMs": 73380,
+  "timestampMs": 73200,
+  "confidence": 0.998
+ },
+ {
+  "text": " sistema",
+  "startMs": 73380,
+  "endMs": 73860,
+  "timestampMs": 73620,
+  "confidence": 0.992
+ },
+ {
+  "text": " solar,",
+  "startMs": 73860,
+  "endMs": 74220,
+  "timestampMs": 74040,
+  "confidence": 0.995
+ },
+ {
+  "text": " então",
+  "startMs": 74720,
+  "endMs": 75000,
+  "timestampMs": 74860,
+  "confidence": 0.996
+ },
+ {
+  "text": " começar",
+  "startMs": 75000,
+  "endMs": 75500,
+  "timestampMs": 75250,
+  "confidence": 0.67
+ },
+ {
+  "text": " a",
+  "startMs": 75500,
+  "endMs": 75660,
+  "timestampMs": 75580,
+  "confidence": 0.976
+ },
+ {
+  "text": " vida",
+  "startMs": 75660,
+  "endMs": 75880,
+  "timestampMs": 75770,
+  "confidence": 0.999
+ },
+ {
+  "text": " é",
+  "startMs": 75880,
+  "endMs": 76020,
+  "timestampMs": 75950,
+  "confidence": 0.996
+ },
+ {
+  "text": " fácil.",
+  "startMs": 76020,
+  "endMs": 76400,
+  "timestampMs": 76210,
+  "confidence": 0.998
+ },
+ {
+  "text": " E",
+  "startMs": 76900,
+  "endMs": 77080,
+  "timestampMs": 76990,
+  "confidence": 0.969
+ },
+ {
+  "text": " se",
+  "startMs": 77080,
+  "endMs": 77140,
+  "timestampMs": 77110,
+  "confidence": 0.853
+ },
+ {
+  "text": " o",
+  "startMs": 77140,
+  "endMs": 77260,
+  "timestampMs": 77200,
+  "confidence": 0.997
+ },
+ {
+  "text": " começo",
+  "startMs": 77260,
+  "endMs": 77560,
+  "timestampMs": 77410,
+  "confidence": 0.987
+ },
+ {
+  "text": " é",
+  "startMs": 77560,
+  "endMs": 77760,
+  "timestampMs": 77660,
+  "confidence": 0.996
+ },
+ {
+  "text": " fácil,",
+  "startMs": 77760,
+  "endMs": 78180,
+  "timestampMs": 77970,
+  "confidence": 0.999
+ },
+ {
+  "text": " o",
+  "startMs": 78680,
+  "endMs": 78800,
+  "timestampMs": 78740,
+  "confidence": 0.995
+ },
+ {
+  "text": " filtro",
+  "startMs": 78800,
+  "endMs": 79240,
+  "timestampMs": 79020,
+  "confidence": 0.974
+ },
+ {
+  "text": " não",
+  "startMs": 79240,
+  "endMs": 79560,
+  "timestampMs": 79400,
+  "confidence": 0.997
+ },
+ {
+  "text": " ficou",
+  "startMs": 79560,
+  "endMs": 79880,
+  "timestampMs": 79720,
+  "confidence": 0.994
+ },
+ {
+  "text": " para",
+  "startMs": 79880,
+  "endMs": 80140,
+  "timestampMs": 80010,
+  "confidence": 0.991
+ },
+ {
+  "text": " trás",
+  "startMs": 80140,
+  "endMs": 80480,
+  "timestampMs": 80310,
+  "confidence": 0.988
+ },
+ {
+  "text": " no",
+  "startMs": 80480,
+  "endMs": 80640,
+  "timestampMs": 80560,
+  "confidence": 0.977
+ },
+ {
+  "text": " nosso",
+  "startMs": 80640,
+  "endMs": 80840,
+  "timestampMs": 80740,
+  "confidence": 0.998
+ },
+ {
+  "text": " passado.",
+  "startMs": 80840,
+  "endMs": 81320,
+  "timestampMs": 81080,
+  "confidence": 0.993
+ },
+ {
+  "text": " Ele",
+  "startMs": 81320,
+  "endMs": 81940,
+  "timestampMs": 81630,
+  "confidence": 0.013
+ },
+ {
+  "text": " ainda",
+  "startMs": 81940,
+  "endMs": 82340,
+  "timestampMs": 82140,
+  "confidence": 0.981
+ },
+ {
+  "text": " está",
+  "startMs": 82340,
+  "endMs": 82720,
+  "timestampMs": 82530,
+  "confidence": 0.994
+ },
+ {
+  "text": " à",
+  "startMs": 82720,
+  "endMs": 82860,
+  "timestampMs": 82790,
+  "confidence": 0.917
+ },
+ {
+  "text": " nossa",
+  "startMs": 82860,
+  "endMs": 82960,
+  "timestampMs": 82910,
+  "confidence": 0.998
+ },
+ {
+  "text": " frente,",
+  "startMs": 82960,
+  "endMs": 83520,
+  "timestampMs": 83240,
+  "confidence": 0.999
+ },
+ {
+  "text": " algo",
+  "startMs": 84000,
+  "endMs": 84400,
+  "timestampMs": 84200,
+  "confidence": 0.993
+ },
+ {
+  "text": " que",
+  "startMs": 84400,
+  "endMs": 84600,
+  "timestampMs": 84500,
+  "confidence": 0.998
+ },
+ {
+  "text": " apaga",
+  "startMs": 84600,
+  "endMs": 84960,
+  "timestampMs": 84780,
+  "confidence": 0.996
+ },
+ {
+  "text": " toda",
+  "startMs": 84960,
+  "endMs": 85360,
+  "timestampMs": 85160,
+  "confidence": 0.989
+ },
+ {
+  "text": " a",
+  "startMs": 85360,
+  "endMs": 85600,
+  "timestampMs": 85480,
+  "confidence": 0.768
+ },
+ {
+  "text": " civilização",
+  "startMs": 85600,
+  "endMs": 86200,
+  "timestampMs": 85900,
+  "confidence": 0.992
+ },
+ {
+  "text": " que",
+  "startMs": 86200,
+  "endMs": 86420,
+  "timestampMs": 86310,
+  "confidence": 0.993
+ },
+ {
+  "text": " chega",
+  "startMs": 86420,
+  "endMs": 86780,
+  "timestampMs": 86600,
+  "confidence": 0.996
+ },
+ {
+  "text": " a",
+  "startMs": 86780,
+  "endMs": 86960,
+  "timestampMs": 86870,
+  "confidence": 0.716
+ },
+ {
+  "text": " onde",
+  "startMs": 86960,
+  "endMs": 87120,
+  "timestampMs": 87040,
+  "confidence": 0.634
+ },
+ {
+  "text": " nós",
+  "startMs": 87120,
+  "endMs": 87380,
+  "timestampMs": 87250,
+  "confidence": 0.896
+ },
+ {
+  "text": " chegamos,",
+  "startMs": 87380,
+  "endMs": 87900,
+  "timestampMs": 87640,
+  "confidence": 0.997
+ },
+ {
+  "text": " sem",
+  "startMs": 88260,
+  "endMs": 88660,
+  "timestampMs": 88460,
+  "confidence": 0.995
+ },
+ {
+  "text": " exceção.",
+  "startMs": 88660,
+  "endMs": 89200,
+  "timestampMs": 88930,
+  "confidence": 0.989
+ },
+ {
+  "text": " Então,",
+  "startMs": 89720,
+  "endMs": 90040,
+  "timestampMs": 89880,
+  "confidence": 0.987
+ },
+ {
+  "text": " se",
+  "startMs": 90400,
+  "endMs": 90620,
+  "timestampMs": 90510,
+  "confidence": 0.996
+ },
+ {
+  "text": " um",
+  "startMs": 90620,
+  "endMs": 90760,
+  "timestampMs": 90690,
+  "confidence": 0.991
+ },
+ {
+  "text": " dia",
+  "startMs": 90760,
+  "endMs": 91000,
+  "timestampMs": 90880,
+  "confidence": 0.999
+ },
+ {
+  "text": " essas",
+  "startMs": 91000,
+  "endMs": 91240,
+  "timestampMs": 91120,
+  "confidence": 0.99
+ },
+ {
+  "text": " rochas",
+  "startMs": 91240,
+  "endMs": 91700,
+  "timestampMs": 91470,
+  "confidence": 0.97
+ },
+ {
+  "text": " de",
+  "startMs": 91700,
+  "endMs": 91860,
+  "timestampMs": 91780,
+  "confidence": 0.996
+ },
+ {
+  "text": " Marte",
+  "startMs": 91860,
+  "endMs": 92240,
+  "timestampMs": 92050,
+  "confidence": 0.917
+ },
+ {
+  "text": " chegarem",
+  "startMs": 92240,
+  "endMs": 92740,
+  "timestampMs": 92490,
+  "confidence": 0.993
+ },
+ {
+  "text": " à",
+  "startMs": 92740,
+  "endMs": 92880,
+  "timestampMs": 92810,
+  "confidence": 0.928
+ },
+ {
+  "text": " Terra,",
+  "startMs": 92880,
+  "endMs": 93180,
+  "timestampMs": 93030,
+  "confidence": 0.657
+ },
+ {
+  "text": " torça",
+  "startMs": 93640,
+  "endMs": 93880,
+  "timestampMs": 93760,
+  "confidence": 0.989
+ },
+ {
+  "text": " por",
+  "startMs": 93880,
+  "endMs": 94100,
+  "timestampMs": 93990,
+  "confidence": 0.714
+ },
+ {
+  "text": " uma",
+  "startMs": 94100,
+  "endMs": 94240,
+  "timestampMs": 94170,
+  "confidence": 0.994
+ },
+ {
+  "text": " coisa,",
+  "startMs": 94240,
+  "endMs": 94620,
+  "timestampMs": 94430,
+  "confidence": 0.999
+ },
+ {
+  "text": " que",
+  "startMs": 95040,
+  "endMs": 95180,
+  "timestampMs": 95110,
+  "confidence": 0.995
+ },
+ {
+  "text": " estejam",
+  "startMs": 95180,
+  "endMs": 95600,
+  "timestampMs": 95390,
+  "confidence": 0.98
+ },
+ {
+  "text": " vazias.",
+  "startMs": 95600,
+  "endMs": 96260,
+  "timestampMs": 95930,
+  "confidence": 0.995
+ },
+ {
+  "text": " Porque",
+  "startMs": 96800,
+  "endMs": 97100,
+  "timestampMs": 96950,
+  "confidence": 0.93
+ },
+ {
+  "text": " um",
+  "startMs": 97100,
+  "endMs": 97300,
+  "timestampMs": 97200,
+  "confidence": 0.987
+ },
+ {
+  "text": " único",
+  "startMs": 97300,
+  "endMs": 97660,
+  "timestampMs": 97480,
+  "confidence": 0.998
+ },
+ {
+  "text": " microbe",
+  "startMs": 97660,
+  "endMs": 98200,
+  "timestampMs": 97930,
+  "confidence": 0.722
+ },
+ {
+  "text": " morto",
+  "startMs": 98200,
+  "endMs": 98780,
+  "timestampMs": 98490,
+  "confidence": 0.972
+ },
+ {
+  "text": " pode",
+  "startMs": 98780,
+  "endMs": 99100,
+  "timestampMs": 98940,
+  "confidence": 0.984
+ },
+ {
+  "text": " ser",
+  "startMs": 99100,
+  "endMs": 99360,
+  "timestampMs": 99230,
+  "confidence": 0.999
+ },
+ {
+  "text": " o",
+  "startMs": 99360,
+  "endMs": 99460,
+  "timestampMs": 99410,
+  "confidence": 0.997
+ },
+ {
+  "text": " primeiro",
+  "startMs": 99460,
+  "endMs": 99860,
+  "timestampMs": 99660,
+  "confidence": 0.996
+ },
+ {
+  "text": " aviso",
+  "startMs": 99860,
+  "endMs": 100440,
+  "timestampMs": 100150,
+  "confidence": 0.993
+ },
+ {
+  "text": " de",
+  "startMs": 100440,
+  "endMs": 100900,
+  "timestampMs": 100670,
+  "confidence": 0.967
+ },
+ {
+  "text": " que",
+  "startMs": 100900,
+  "endMs": 101020,
+  "timestampMs": 100960,
+  "confidence": 0.999
+ },
+ {
+  "text": " o",
+  "startMs": 101020,
+  "endMs": 101140,
+  "timestampMs": 101080,
+  "confidence": 0.943
+ },
+ {
+  "text": " nosso",
+  "startMs": 101140,
+  "endMs": 101380,
+  "timestampMs": 101260,
+  "confidence": 0.997
+ },
+ {
+  "text": " relógio",
+  "startMs": 101380,
+  "endMs": 102080,
+  "timestampMs": 101730,
+  "confidence": 0.973
+ },
+ {
+  "text": " já",
+  "startMs": 102080,
+  "endMs": 102440,
+  "timestampMs": 102260,
+  "confidence": 0.998
+ },
+ {
+  "text": " começou",
+  "startMs": 102440,
+  "endMs": 102920,
+  "timestampMs": 102680,
+  "confidence": 0.995
+ },
+ {
+  "text": " a",
+  "startMs": 102920,
+  "endMs": 103060,
+  "timestampMs": 102990,
+  "confidence": 0.999
+ },
+ {
+  "text": " correr.",
+  "startMs": 103060,
+  "endMs": 103300,
+  "timestampMs": 103180,
+  "confidence": 0.993
+ }
+]
