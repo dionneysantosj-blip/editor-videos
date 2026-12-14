@@ -39,7 +39,7 @@ export const PalavraImpacto: React.FC<PalavraImpactoProps> = ({ palavra, acima, 
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", pointerEvents: "none" }}>
       {/* véu escuro atrás do texto para garantir leitura em fundos claros */}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 55% 35% at 50% 50%, rgba(0,0,0,0.55), rgba(0,0,0,0) 70%)", opacity: op }} />
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", opacity: op, scale: String(sc) }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: tamanho * 0.14, opacity: op, scale: String(sc) }}>
         {acima ? <div style={sub}>{acima}</div> : null}
         <div
           style={{

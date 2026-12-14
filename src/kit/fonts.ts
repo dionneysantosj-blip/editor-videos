@@ -39,3 +39,5 @@ export const fonteSuspense = carregar("Inter", [
   { file: "Inter-300i.ttf", weight: "300", style: "italic" },
   { file: "Inter-400i.ttf", weight: "400", style: "italic" },
 ]);
+/** Manuscrito (cartas, rascunhos) — Homemade Apple, Apache 2.0 */
+export const fonteManuscrita = carregar("Homemade Apple", [{ file: "HomemadeApple-400.woff2", weight: "400" }]);
