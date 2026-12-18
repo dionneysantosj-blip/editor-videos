@@ -6,7 +6,11 @@ Kit de edição cinematográfica (Remotion + HyperFrames) construído a partir d
 ## Regras do usuário (obrigatórias)
 - **Não executar comandos nem renderizar sem pedido explícito.** Pré-produção = só ler, planejar e responder. Não criar vídeos de teste.
 - Texto na tela = **apenas palavras de impacto** do roteiro (sem legenda corrida), salvo pedido contrário.
-- Mídia do usuário fica no **Google Drive** (conector): pasta `PROJETO VÍDEO 1 - CLAUDE` › `PROJETO VÍDEO 1`.
+- Mídia do usuário (desde o Vídeo 6): pasta **`VERTICAL - COSMONAUTA`** no computador dele (DIONNEY, OneDrive), acessada pelo Remote Control.
+  Transferência sem limite de tamanho: no computador, `gh release create video-N --repo dionneysantosj-blip/cosmonauta-midias <arquivos>`
+  (repo **privado**); aqui, baixar os assets com `gh api -H "Accept: application/octet-stream" repos/dionneysantosj-blip/cosmonauta-midias/releases/assets/<id>`
+  para `public/projetos/<slug>/cenas-orig/` e conferir os tamanhos. **Nunca** pôr mídias neste repo (é público).
+  Fallback: Google Drive (conector, limite de 10 MB por arquivo).
 - Clipe mais curto que o trecho de fala → desacelerar o necessário para cobrir (avisar se < 70%).
 - Documentos de cada projeto em `projetos/<slug>/` (roteiro, mapa de cenas, plano de edição).
 
