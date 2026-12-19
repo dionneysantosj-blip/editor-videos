@@ -2,7 +2,7 @@
 
 Alternativas de título: "E Se a Vida Não For Daqui?" · "O Planeta Que Não Foi Feito Pra Nós"
 Referência: ssstik.io_1797639469074.mp4 (85,5 s, 214 palavras, 150 ppm, 16:9, 1024×576).
-Nosso roteiro: ~245 palavras → **~1:40** no seu ritmo de narração (~148 ppm). Para chegar perto de 1:25, corte o bloco 4 (evidências) para uma só prova, Bennu (−30 palavras).
+Nosso roteiro: ~296 palavras → **~1:50** no seu ritmo real (o Vídeo 6 teve 282 palavras em 1:47). Para chegar perto de 1:25, deixe só uma prova no bloco 4 (Bennu) e corte as linhas 10 e 11 (−35 palavras).
 
 ---
 
@@ -42,75 +42,73 @@ Nosso roteiro: ~245 palavras → **~1:40** no seu ritmo de narração (~148 ppm)
 > Marcações: **[A]** manchete 3 camadas · **[B]** empilhado · **[C]** frase-tese (máquina de escrever) · ⬛ tela preta · 🎬 sugestão de imagem
 
 ### Bloco 1 — Gancho (0–18 s)
-1. Existe uma teoria que incomoda muita gente: a de que o ser humano não foi feito pra viver na Terra.
+1. Existe uma teoria incômoda: a de que o ser humano não foi feito pra viver na Terra.
    **[A]** *o ser humano* / **NÃO FOI FEITO** / *pra viver aqui* · 🎬 Terra à noite vista da órbita
 2. E repara: a gente passa a vida inteira tentando ir embora daqui.
    **[B]** IR EMBORA / daqui · 🎬 lançamento de foguete
-3. Foguetes. Estações no espaço. Telescópios que, todas as noites, procuram outro planeta que possa nos receber.
+3. Foguetes. Estações no espaço. Telescópios procurando, toda noite, outro planeta.
    🎬 estação espacial → telescópio girando de noite → exoplaneta
-4. Por que uma espécie procuraria tanto uma casa nova… se essa aqui fosse mesmo a dela?
+4. Por que procurar tanto uma casa nova… se esta fosse mesmo a nossa?
    **[A]** *por que procurar uma* / **CASA NOVA?** · 🎬 astronauta olhando a Terra
 5. Pensa bem.
    ⬛ (trilha some) · 🎬 rosto no escuro, olhos se abrindo
 
 ### Bloco 2 — A lista (18–48 s)
-6. A gente precisa de roupa pra aguentar o frio, e de sombra pra aguentar o sol.
+6. A gente precisa de roupa pro frio e de sombra pro sol.
    🎬 pessoa encolhida na neve → asfalto tremendo de calor
 7. Vive cercado de água, e não pode beber o oceano.
    **[B]** SEDE / no meio do oceano · 🎬 mar visto de cima
 8. Fica poucos minutos sem ar, e o cérebro começa a morrer.
    **[B]** SEM AR / poucos minutos · 🎬 mergulhador subindo / bolhas
-9. O mesmo Sol que mantém a gente vivo queima a pele e quebra o nosso DNA.
+9. O mesmo Sol que mantém a gente vivo quebra o nosso DNA.
    **[A]** *o mesmo Sol que te mantém vivo* / **QUEBRA** / *o seu DNA* · 🎬 Sol em close → hélice de DNA 3D
-10. Cinco graus a mais no corpo, e as nossas células começam a falhar.
+10. Cinco graus a mais no corpo, e as células começam a falhar.
     **[B]** +5 °C / e o corpo falha · 🎬 termômetro / imagem térmica
-11. Pra sobreviver aqui, tivemos que inventar abrigo, fogo, remédio… cidades inteiras.
+11. Tivemos que inventar fogo, abrigo, remédio… cidades inteiras.
     🎬 fogueira → cidade em longa exposição
 12. É como se a gente morasse num planeta que nunca foi feito pra nós.
     **[C]** "É como se a gente morasse num planeta\nque nunca foi feito pra nós." · 🎬 árvore solitária sob a Via Láctea (plano longo)
 
 ### Bloco 3 — A virada (48–72 s)
-13. Só que a ciência conta essa história de um jeito mais honesto… e bem mais estranho.
+13. Só que a ciência conta essa história de outro jeito. Mais estranho.
     ⬛ → 🎬 céu girando (time-lapse)
-14. Não existe prova nenhuma de que o ser humano veio de outro planeta. O nosso DNA é parente do DNA de uma árvore, de um peixe, de uma bactéria.
+14. Não há prova de que o ser humano veio de outro planeta. O nosso DNA é parente do DNA de uma árvore, de um peixe, de uma bactéria.
     🎬 floresta → peixe → microscópio
 15. A família é uma só. O mistério está no começo dela.
     **[B]** UMA SÓ / família · 🎬 mão tocando tronco de árvore
 16. A Terra mal tinha esfriado, e a vida já estava aqui. Rápido. Rápido demais.
     **[A]** *a vida apareceu* / **RÁPIDO DEMAIS** · 🎬 Terra primitiva com lava e oceano → estromatólitos
-17. E é aí que entra uma hipótese científica chamada panspermia.
+17. É aí que entra uma hipótese científica chamada panspermia.
     ⬛ mergulho no preto + subdrop → **[A]** *uma hipótese chamada* / **PANSPERMIA** · 🎬 sistema solar
-18. E se a vida, ou as peças que montam a vida, não tivessem começado aqui?
-    🎬 planetas girando ao redor de uma estrela
-19. E se tivessem viajado pelo espaço, escondidas dentro de rochas, de um mundo pro outro?
-    🎬 meteoro entrando na atmosfera (laranja) · **[B]** DENTRO / das rochas
+18. E se a vida, ou as peças dela, tivessem viajado pelo espaço, escondidas dentro de rochas, de um mundo pro outro?
+    🎬 planetas ao redor de uma estrela → meteoro entrando na atmosfera (laranja) · **[B]** DENTRO / das rochas
 
-### Bloco 4 — As provas (72–86 s)
-20. Parece ficção. Mas já existem pedaços de Marte caídos aqui na Terra.
+### Bloco 4 — As provas (70–84 s)
+19. Parece ficção. Mas pedaços de Marte já caíram aqui.
     flash suave · **[B]** MARTE / caiu aqui · 🎬 meteorito na neve da Antártida
-21. Já teve bactéria que sobreviveu três anos do lado de fora da Estação Espacial.
+20. Bactérias já sobreviveram três anos do lado de fora da Estação Espacial.
     flash suave · **[B]** 3 ANOS / no vácuo · 🎬 ISS / microscópio
-22. E, em 2025, a poeira do asteroide Bennu trouxe aminoácidos e as cinco letras do código genético.
+21. E em 2025, a poeira do asteroide Bennu trouxe as cinco letras do código genético.
     flash suave · **[A]** *a poeira de* / **BENNU** / *trouxe as letras da vida* · 🎬 asteroide Bennu / cápsula pousando
 
-### Bloco 5 — Fecho (86–100 s)
-23. Então talvez a gente não seja estrangeiro aqui.
+### Bloco 5 — Fecho (84–105 s)
+22. Então talvez a gente não seja estrangeiro aqui.
     🎬 multidão vista de cima (lenta)
-24. Talvez a vida inteira seja.
+23. Talvez a vida inteira seja.
     **[A]** *talvez* / **A VIDA INTEIRA** / *seja estrangeira* · 🎬 Terra inteira girando no escuro
-25. E se a Terra não foi o lugar onde a vida nasceu… mas só o primeiro lugar onde ela conseguiu ficar?
+24. E se a Terra não foi onde a vida nasceu… mas só o primeiro lugar onde ela conseguiu ficar?
     (trilha some) **[C]** "Não o lugar onde a vida nasceu.\nO primeiro lugar onde ela conseguiu ficar." · 🎬 céu com meteoros sobre montanhas → fade
 
 ### Texto corrido (para gravar)
-Existe uma teoria que incomoda muita gente: a de que o ser humano não foi feito pra viver na Terra. E repara: a gente passa a vida inteira tentando ir embora daqui. Foguetes. Estações no espaço. Telescópios que, todas as noites, procuram outro planeta que possa nos receber. Por que uma espécie procuraria tanto uma casa nova… se essa aqui fosse mesmo a dela? Pensa bem.
+Existe uma teoria incômoda: a de que o ser humano não foi feito pra viver na Terra. E repara: a gente passa a vida inteira tentando ir embora daqui. Foguetes. Estações no espaço. Telescópios procurando, toda noite, outro planeta. Por que procurar tanto uma casa nova… se esta fosse mesmo a nossa? Pensa bem.
 
-A gente precisa de roupa pra aguentar o frio, e de sombra pra aguentar o sol. Vive cercado de água, e não pode beber o oceano. Fica poucos minutos sem ar, e o cérebro começa a morrer. O mesmo Sol que mantém a gente vivo queima a pele e quebra o nosso DNA. Cinco graus a mais no corpo, e as nossas células começam a falhar. Pra sobreviver aqui, tivemos que inventar abrigo, fogo, remédio… cidades inteiras. É como se a gente morasse num planeta que nunca foi feito pra nós.
+A gente precisa de roupa pro frio e de sombra pro sol. Vive cercado de água, e não pode beber o oceano. Fica poucos minutos sem ar, e o cérebro começa a morrer. O mesmo Sol que mantém a gente vivo quebra o nosso DNA. Cinco graus a mais no corpo, e as células começam a falhar. Tivemos que inventar fogo, abrigo, remédio… cidades inteiras. É como se a gente morasse num planeta que nunca foi feito pra nós.
 
-Só que a ciência conta essa história de um jeito mais honesto… e bem mais estranho. Não existe prova nenhuma de que o ser humano veio de outro planeta. O nosso DNA é parente do DNA de uma árvore, de um peixe, de uma bactéria. A família é uma só. O mistério está no começo dela. A Terra mal tinha esfriado, e a vida já estava aqui. Rápido. Rápido demais. E é aí que entra uma hipótese científica chamada panspermia. E se a vida, ou as peças que montam a vida, não tivessem começado aqui? E se tivessem viajado pelo espaço, escondidas dentro de rochas, de um mundo pro outro?
+Só que a ciência conta essa história de outro jeito. Mais estranho. Não há prova de que o ser humano veio de outro planeta. O nosso DNA é parente do DNA de uma árvore, de um peixe, de uma bactéria. A família é uma só. O mistério está no começo dela. A Terra mal tinha esfriado, e a vida já estava aqui. Rápido. Rápido demais. É aí que entra uma hipótese científica chamada panspermia. E se a vida, ou as peças dela, tivessem viajado pelo espaço, escondidas dentro de rochas, de um mundo pro outro?
 
-Parece ficção. Mas já existem pedaços de Marte caídos aqui na Terra. Já teve bactéria que sobreviveu três anos do lado de fora da Estação Espacial. E, em 2025, a poeira do asteroide Bennu trouxe aminoácidos e as cinco letras do código genético.
+Parece ficção. Mas pedaços de Marte já caíram aqui. Bactérias já sobreviveram três anos do lado de fora da Estação Espacial. E em 2025, a poeira do asteroide Bennu trouxe as cinco letras do código genético.
 
-Então talvez a gente não seja estrangeiro aqui. Talvez a vida inteira seja. E se a Terra não foi o lugar onde a vida nasceu… mas só o primeiro lugar onde ela conseguiu ficar?
+Então talvez a gente não seja estrangeiro aqui. Talvez a vida inteira seja. E se a Terra não foi onde a vida nasceu… mas só o primeiro lugar onde ela conseguiu ficar?
 
 ---
 
