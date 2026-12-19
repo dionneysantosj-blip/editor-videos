@@ -44,8 +44,10 @@ const v = (n: number, mov: "aproximar" | "afastar" | "deriva-esq" | "deriva-dir"
 
 const cenas: Cena[] = [
   { ate: 5.44, shot: v(1, "aproximar", 0.05), transicao: "dissolve" },
-  // o plano 02 começa na Terra vista pela janela (o trecho anterior é só o preto do espaço)
-  { ate: 9.88, shot: { ...v(2), inicioFonte: 3.3, velocidade: 0.8 }, transicao: "dissolve" },
+  // a cena 02 tem trechos pretos no meio: usa só a borda da Terra (0–1,2 s) e a Terra pela janela (4,95–6,8 s), a 60%
+  // (trechos já desacelerados no ffmpeg: 02a.mp4 e 02b.mp4)
+  { ate: 7.1, shot: { ...v(2), src: `${P}/cenas-hd/02a.mp4` } },
+  { ate: 9.88, shot: { ...v(2, "aproximar", 0.04), src: `${P}/cenas-hd/02b.mp4` }, transicao: "dissolve" },
   // "foguetes, estações no espaço, telescópios procurando, toda noite, outro planeta"
   { ate: 10.84, shot: v(3, "aproximar", 0.06) },
   { ate: 12.52, shot: v(4, "deriva-dir", 0.04), transicao: "dissolve" },

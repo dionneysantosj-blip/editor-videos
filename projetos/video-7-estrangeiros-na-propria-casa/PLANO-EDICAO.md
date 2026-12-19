@@ -2,7 +2,7 @@
 
 Narração 113,3 s (300 palavras, 159 ppm), velocidade 1.0 · duração 1:56 · 16:9 · trilha Deep Space.
 Mídias: 37 cenas da pasta VERTICAL - COSMONAUTA → release privada `cosmonauta-midias/video-7` → `cenas-hd/` (todas já em HD; a 36 era 1920×888 e foi recortada para 1080).
-Nenhuma cena precisou ser desacelerada.
+A cena 02 tem dois cortes para o preto no meio do arquivo: foram usados só os dois trechos limpos (borda da Terra e Terra pela janela), a 60% da velocidade (02a.mp4 e 02b.mp4). As demais cenas não foram desaceleradas.
 
 | Corte (s) | Cena | Lettering / grafismo |
 |---|---|---|
