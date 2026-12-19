@@ -44,7 +44,8 @@ const v = (n: number, mov: "aproximar" | "afastar" | "deriva-esq" | "deriva-dir"
 
 const cenas: Cena[] = [
   { ate: 5.44, shot: v(1, "aproximar", 0.05), transicao: "dissolve" },
-  { ate: 9.88, shot: v(2), transicao: "dissolve" },
+  // o plano 02 começa na Terra vista pela janela (o trecho anterior é só o preto do espaço)
+  { ate: 9.88, shot: { ...v(2), inicioFonte: 3.3, velocidade: 0.8 }, transicao: "dissolve" },
   // "foguetes, estações no espaço, telescópios procurando, toda noite, outro planeta"
   { ate: 10.84, shot: v(3, "aproximar", 0.06) },
   { ate: 12.52, shot: v(4, "deriva-dir", 0.04), transicao: "dissolve" },
